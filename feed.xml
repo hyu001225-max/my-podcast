@@ -2,6 +2,26 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>AIエージェント日次速報 2026年11月29日版　誰もいない時間に走る定期実行は、前回の記憶も承認者も持たないと知ってから頼む</title>
+      <link>https://note.com/vivid_quince2775/n/na2cfb7917fbf</link>
+      <guid isPermaLink="true">https://note.com/vivid_quince2775/n/na2cfb7917fbf</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
+      <enclosure url="https://hyu001225-max.github.io/my-podcast/episodes/20261129-daily-2026-11-29.mp3" length="6474323" type="audio/mpeg" />
+      <description>毎朝の要約を定期実行に任せたら、ある日から空の報告が届くようになった。原因を探ると、前夜に「確認が必要です」と手を止めたまま、返事を待ち続けていた。承認ボタンを押す人間が、その時間帯にはいない。報告は来ず、失敗の通知も来ない。気づくのは、締切の直前になってからだ。
+
+定期実行の事故の原因は、賢さの不足ではなく、前提の欠落にある。起動のたびに会話が白紙に戻るため、昨日までに決めた前提が消える。しかも画面の前に人がいないので、途中の質問にも答えが返らない。この二つが重なると、AIは待ち続けるか、依頼文の想像で先へ進む。どちらに転んでも、翌朝の自分が尻拭いをする。
+
+直近の三回では、子への委譲、成果物の置き場、会話検索の範囲を確かめた。今...</description>
+      <itunes:summary>毎朝の要約を定期実行に任せたら、ある日から空の報告が届くようになった。原因を探ると、前夜に「確認が必要です」と手を止めたまま、返事を待ち続けていた。承認ボタンを押す人間が、その時間帯にはいない。報告は来ず、失敗の通知も来ない。気づくのは、締切の直前になってからだ。
+
+定期実行の事故の原因は、賢さの不足ではなく、前提の欠落にある。起動のたびに会話が白紙に戻るため、昨日までに決めた前提が消える。しかも画面の前に人がいないので、途中の質問にも答えが返らない。この二つが重なると、AIは待ち続けるか、依頼文の想像で先へ進む。どちらに転んでも、翌朝の自分が尻拭いをする。
+
+直近の三回では、子への委譲、成果物の置き場、会話検索の範囲を確かめた。今...</itunes:summary>
+      <itunes:author>とあるITエンジニア | AIと仕事の仕組み化</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <content:encoded>https://note.com/vivid_quince2775/n/na2cfb7917fbf</content:encoded>
+    </item>
+    <item>
       <title>AIエージェント日次速報 2026年11月28日版　子のエージェントに仕事を渡す前に、親の会話が何も渡らない前提で依頼書を書く</title>
       <link>https://note.com/vivid_quince2775/n/n8fbd87153878</link>
       <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n8fbd87153878</guid>
@@ -2881,7 +2901,7 @@ Claude...</itunes:summary>
     <link>https://note.com/vivid_quince2775</link>
     <description>AIエージェントや業務OS化の動向を、実務目線でやわらかく整理して届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 28 Nov 2026 03:01:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:01:47 +0000</lastBuildDate>
     <itunes:author>とあるITエンジニア</itunes:author>
     <itunes:summary>AIエージェント、業務OS化、実務活用の観点から日次でニュースと示唆を届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
