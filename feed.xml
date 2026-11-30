@@ -2,6 +2,24 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>AIエージェント日次速報 2026年11月30日版　AIが自分で書き留めた記憶を、次の会話に効く前に点検して消せるようにする</title>
+      <link>https://note.com/vivid_quince2775/n/n94d536f47f08</link>
+      <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n94d536f47f08</guid>
+      <pubDate>Mon, 30 Nov 2026 07:01:01 +0900</pubDate>
+      <enclosure url="https://hyu001225-max.github.io/my-podcast/episodes/20261130-daily-2026-11-30.mp3" length="5939754" type="audio/mpeg" />
+      <description>先月に一度だけ口にした愚痴が、AIの中で「この人の好み」に化けていた。そう気づいたのは、頼んでいない書き方で成果物が返ってきた朝だった。記憶は自分で書いた覚えがない。AIが会話の合間に勝手に書き留め、次の会話の冒頭へ黙って差し込んでいたのだ。しかも間違った一行は、正しい指示と同じ重みで読まれる。
+
+原因は、記憶が会話の外に置かれ、AIの手で書き換えられたまま、毎回の会話の冒頭へ注入される点にある。注入された一行は、モデルから見れば根拠の出所が分からない前提だ。古い回避策や、一度きりの例外や、他人の依頼から混ざった癖が、期限もなく積もる。点検する習慣が無ければ、直すきっかけも来ない。書かせた本人が気づけない場所で、挙動のずれが育つ。
+...</description>
+      <itunes:summary>先月に一度だけ口にした愚痴が、AIの中で「この人の好み」に化けていた。そう気づいたのは、頼んでいない書き方で成果物が返ってきた朝だった。記憶は自分で書いた覚えがない。AIが会話の合間に勝手に書き留め、次の会話の冒頭へ黙って差し込んでいたのだ。しかも間違った一行は、正しい指示と同じ重みで読まれる。
+
+原因は、記憶が会話の外に置かれ、AIの手で書き換えられたまま、毎回の会話の冒頭へ注入される点にある。注入された一行は、モデルから見れば根拠の出所が分からない前提だ。古い回避策や、一度きりの例外や、他人の依頼から混ざった癖が、期限もなく積もる。点検する習慣が無ければ、直すきっかけも来ない。書かせた本人が気づけない場所で、挙動のずれが育つ。
+...</itunes:summary>
+      <itunes:author>とあるITエンジニア | AIと仕事の仕組み化</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <content:encoded>https://note.com/vivid_quince2775/n/n94d536f47f08</content:encoded>
+    </item>
+    <item>
       <title>AIエージェント日次速報 2026年11月29日版　誰もいない時間に走る定期実行は、前回の記憶も承認者も持たないと知ってから頼む</title>
       <link>https://note.com/vivid_quince2775/n/na2cfb7917fbf</link>
       <guid isPermaLink="true">https://note.com/vivid_quince2775/n/na2cfb7917fbf</guid>
@@ -2901,7 +2919,7 @@ Claude...</itunes:summary>
     <link>https://note.com/vivid_quince2775</link>
     <description>AIエージェントや業務OS化の動向を、実務目線でやわらかく整理して届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:01:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:02:36 +0000</lastBuildDate>
     <itunes:author>とあるITエンジニア</itunes:author>
     <itunes:summary>AIエージェント、業務OS化、実務活用の観点から日次でニュースと示唆を届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
