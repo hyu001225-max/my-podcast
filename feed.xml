@@ -2,6 +2,22 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>AIエージェント日次速報 2026年12月5日版　AI本体が裏で更新されて挙動が変わる前に、更新の方式と、更新後に確かめる順番を決める</title>
+      <link>https://note.com/vivid_quince2775/n/n9d5ba400ea3c</link>
+      <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n9d5ba400ea3c</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+      <enclosure url="https://hyu001225-max.github.io/my-podcast/episodes/20261205-daily-2026-12-05.mp3" length="6306722" type="audio/mpeg" />
+      <description>金曜の夜に完璧に動いたプロンプトを、月曜の朝に同じ文面で投げた。返ってきた結果は別物だった。設定ファイルは触っていない。プロンプトも一字も変えていない。それでも手順を飛ばし、確認の質問を増やし、前は通った操作で止まる。原因を探して半日を使い、最後に見つかったのは、週末に道具そのものが裏で更新されていたという事実だった。
+
+エージェントの挙動は、モデルだけでなく、それを包む本体（ハーネス）の版にも左右される。システムプロンプト、ツールの定義、権限の既定値、会話の圧縮のしかたは、本体と一緒に出荷される。版が変われば、先頭に積まれる文字列が変わり、プロンプトキャッシュも別の入力として扱われる。自分の側で何も変えていなくても、入力の列が変わ...</description>
+      <itunes:summary>金曜の夜に完璧に動いたプロンプトを、月曜の朝に同じ文面で投げた。返ってきた結果は別物だった。設定ファイルは触っていない。プロンプトも一字も変えていない。それでも手順を飛ばし、確認の質問を増やし、前は通った操作で止まる。原因を探して半日を使い、最後に見つかったのは、週末に道具そのものが裏で更新されていたという事実だった。
+
+エージェントの挙動は、モデルだけでなく、それを包む本体（ハーネス）の版にも左右される。システムプロンプト、ツールの定義、権限の既定値、会話の圧縮のしかたは、本体と一緒に出荷される。版が変われば、先頭に積まれる文字列が変わり、プロンプトキャッシュも別の入力として扱われる。自分の側で何も変えていなくても、入力の列が変わ...</itunes:summary>
+      <itunes:author>とあるITエンジニア | AIと仕事の仕組み化</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <content:encoded>https://note.com/vivid_quince2775/n/n9d5ba400ea3c</content:encoded>
+    </item>
+    <item>
       <title>AIエージェント日次速報 2026年12月4日版　AIにブラウザを渡す前に、自分のログインを貸すのか、空の別ブラウザで動かすのかを決める</title>
       <link>https://note.com/vivid_quince2775/n/n962833576307</link>
       <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n962833576307</guid>
@@ -2987,7 +3003,7 @@ Claude...</itunes:summary>
     <link>https://note.com/vivid_quince2775</link>
     <description>AIエージェントや業務OS化の動向を、実務目線でやわらかく整理して届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 04 Dec 2026 03:02:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:01:49 +0000</lastBuildDate>
     <itunes:author>とあるITエンジニア</itunes:author>
     <itunes:summary>AIエージェント、業務OS化、実務活用の観点から日次でニュースと示唆を届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
