@@ -2,6 +2,22 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>AIエージェント日次速報 2026年12月6日版　AIの利用枠が尽きて作業が止まる前に、残りを見る場所と、尽きたときの動きを決めておく</title>
+      <link>https://note.com/vivid_quince2775/n/n929568d2aca8</link>
+      <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n929568d2aca8</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <enclosure url="https://hyu001225-max.github.io/my-podcast/episodes/20261206-daily-2026-12-06.mp3" length="6498983" type="audio/mpeg" />
+      <description>午後三時、大きなリファクタの途中でAIが急に止まった。画面には「上限に達した」という趣旨の表示が出て、次の更新は数時間後か、来週だという。変更は半分だけ入り、テストは赤いまま。手元にあるのは、途中で切れた差分と、どこまで進んだかを覚えていない自分だけだ。枠が尽きること自体は避けられない。痛いのは、尽きる瞬間まで残りを一度も見ていなかったことと、尽きたときの動きを何も決めていなかったことだ。
+
+しかも、枠の減り方は直感に合わない。エージェントは一回の返答ごとに、これまでの会話、読み込んだファイル、ツールの出力を、まとめてモデルへ送り直す。会話が長くなるほど、一往復あたりの重さは増える。プロンプトキャッシュが効いていても、効かなくなった...</description>
+      <itunes:summary>午後三時、大きなリファクタの途中でAIが急に止まった。画面には「上限に達した」という趣旨の表示が出て、次の更新は数時間後か、来週だという。変更は半分だけ入り、テストは赤いまま。手元にあるのは、途中で切れた差分と、どこまで進んだかを覚えていない自分だけだ。枠が尽きること自体は避けられない。痛いのは、尽きる瞬間まで残りを一度も見ていなかったことと、尽きたときの動きを何も決めていなかったことだ。
+
+しかも、枠の減り方は直感に合わない。エージェントは一回の返答ごとに、これまでの会話、読み込んだファイル、ツールの出力を、まとめてモデルへ送り直す。会話が長くなるほど、一往復あたりの重さは増える。プロンプトキャッシュが効いていても、効かなくなった...</itunes:summary>
+      <itunes:author>とあるITエンジニア | AIと仕事の仕組み化</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <content:encoded>https://note.com/vivid_quince2775/n/n929568d2aca8</content:encoded>
+    </item>
+    <item>
       <title>AIエージェント日次速報 2026年12月5日版　AI本体が裏で更新されて挙動が変わる前に、更新の方式と、更新後に確かめる順番を決める</title>
       <link>https://note.com/vivid_quince2775/n/n9d5ba400ea3c</link>
       <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n9d5ba400ea3c</guid>
@@ -3003,7 +3019,7 @@ Claude...</itunes:summary>
     <link>https://note.com/vivid_quince2775</link>
     <description>AIエージェントや業務OS化の動向を、実務目線でやわらかく整理して届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:01:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:01:55 +0000</lastBuildDate>
     <itunes:author>とあるITエンジニア</itunes:author>
     <itunes:summary>AIエージェント、業務OS化、実務活用の観点から日次でニュースと示唆を届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
