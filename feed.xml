@@ -2,6 +2,22 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>AIエージェント日次速報 2026年12月7日版　AIが外へ出す通信の行き先を、実行の前に絞る</title>
+      <link>https://note.com/vivid_quince2775/n/nd67d642d2db6</link>
+      <guid isPermaLink="true">https://note.com/vivid_quince2775/n/nd67d642d2db6</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+      <enclosure url="https://hyu001225-max.github.io/my-podcast/episodes/20261207-daily-2026-12-07.mp3" length="5843623" type="audio/mpeg" />
+      <description>AIに依存パッケージの更新を頼んだら、見覚えのないドメインへ接続するコマンドが走っていた。気づいたのは、ログを後から読み返した夜だ。中身を見ると、リポジトリの設定ファイルが読まれ、その一部が外へ送られた疑いまで残っている。コマンドは正規の作業の顔をしていたから、承認ダイアログも一瞬で流した。外へ出る通信は、読むのに時間がかかるうえ、一度出たら取り戻せない。
+
+しかも、エージェントが外へ出す通信は一本ではない。シェルのコマンドが打つ通信、検索や取得のツールが開く通信、つないだ外部サービスへの通信が、それぞれ別の経路で出ていく。モデルは読んだ文章の指示にも従うから、外部のページに混ぜられた一行が、手元の秘密を載せたURLへの接続に化ける...</description>
+      <itunes:summary>AIに依存パッケージの更新を頼んだら、見覚えのないドメインへ接続するコマンドが走っていた。気づいたのは、ログを後から読み返した夜だ。中身を見ると、リポジトリの設定ファイルが読まれ、その一部が外へ送られた疑いまで残っている。コマンドは正規の作業の顔をしていたから、承認ダイアログも一瞬で流した。外へ出る通信は、読むのに時間がかかるうえ、一度出たら取り戻せない。
+
+しかも、エージェントが外へ出す通信は一本ではない。シェルのコマンドが打つ通信、検索や取得のツールが開く通信、つないだ外部サービスへの通信が、それぞれ別の経路で出ていく。モデルは読んだ文章の指示にも従うから、外部のページに混ぜられた一行が、手元の秘密を載せたURLへの接続に化ける...</itunes:summary>
+      <itunes:author>とあるITエンジニア | AIと仕事の仕組み化</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <content:encoded>https://note.com/vivid_quince2775/n/nd67d642d2db6</content:encoded>
+    </item>
+    <item>
       <title>AIエージェント日次速報 2026年12月6日版　AIの利用枠が尽きて作業が止まる前に、残りを見る場所と、尽きたときの動きを決めておく</title>
       <link>https://note.com/vivid_quince2775/n/n929568d2aca8</link>
       <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n929568d2aca8</guid>
@@ -3019,7 +3035,7 @@ Claude...</itunes:summary>
     <link>https://note.com/vivid_quince2775</link>
     <description>AIエージェントや業務OS化の動向を、実務目線でやわらかく整理して届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 06 Dec 2026 03:01:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:01:33 +0000</lastBuildDate>
     <itunes:author>とあるITエンジニア</itunes:author>
     <itunes:summary>AIエージェント、業務OS化、実務活用の観点から日次でニュースと示唆を届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
