@@ -2,6 +2,22 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>AIエージェント日次速報 2026年12月10日版　仕事用と個人用のログインを同じ機械で使うとき、保存先と共有される範囲を先に分ける</title>
+      <link>https://note.com/vivid_quince2775/n/n90b2ee327a39</link>
+      <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n90b2ee327a39</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+      <enclosure url="https://hyu001225-max.github.io/my-podcast/episodes/20261210-daily-2026-12-10.mp3" length="5917602" type="audio/mpeg" />
+      <description>個人のAIの契約で、会社のリポジトリを読ませたことはないか。逆に、会社のアカウントでサインインしたまま、私用の調べものを走らせたことはないか。どちらも画面に警告は出ない。AIは、いま保存されているログインで、黙って動く。使われた枠は誰の請求に載り、会話の記録はどちらの管理下に残るのか。気づくのは、請求書か、管理者からの問い合わせが来たときだ。
+
+原因はログインの置き場所だ。多くの道具は、サインインの結果をマシンのどこかに一つ保存し、次の起動でそれを読み直す。画面を切り替えたつもりでも、別の入口が同じ保存先を読んでいれば、切り替わっていない。しかも保存先は、アプリ、コマンドライン、エディタの拡張で共有されることがある。一つ入れば全部入...</description>
+      <itunes:summary>個人のAIの契約で、会社のリポジトリを読ませたことはないか。逆に、会社のアカウントでサインインしたまま、私用の調べものを走らせたことはないか。どちらも画面に警告は出ない。AIは、いま保存されているログインで、黙って動く。使われた枠は誰の請求に載り、会話の記録はどちらの管理下に残るのか。気づくのは、請求書か、管理者からの問い合わせが来たときだ。
+
+原因はログインの置き場所だ。多くの道具は、サインインの結果をマシンのどこかに一つ保存し、次の起動でそれを読み直す。画面を切り替えたつもりでも、別の入口が同じ保存先を読んでいれば、切り替わっていない。しかも保存先は、アプリ、コマンドライン、エディタの拡張で共有されることがある。一つ入れば全部入...</itunes:summary>
+      <itunes:author>とあるITエンジニア | AIと仕事の仕組み化</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <content:encoded>https://note.com/vivid_quince2775/n/n90b2ee327a39</content:encoded>
+    </item>
+    <item>
       <title>AIエージェント日次速報 2026年12月9日版　別案を試すときは会話を分岐し、分岐が引き継ぐものと、引き継がないものを先に分ける</title>
       <link>https://note.com/vivid_quince2775/n/n8cbf958e364b</link>
       <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n8cbf958e364b</guid>
@@ -3071,7 +3087,7 @@ Claude...</itunes:summary>
     <link>https://note.com/vivid_quince2775</link>
     <description>AIエージェントや業務OS化の動向を、実務目線でやわらかく整理して届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:06:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:01:53 +0000</lastBuildDate>
     <itunes:author>とあるITエンジニア</itunes:author>
     <itunes:summary>AIエージェント、業務OS化、実務活用の観点から日次でニュースと示唆を届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
