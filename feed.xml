@@ -2,6 +2,22 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>AIエージェント日次速報 2026年12月11日版　不具合を報告するとき、添える材料と一緒に外へ出る会話とログを先に確かめる</title>
+      <link>https://note.com/vivid_quince2775/n/nb0607b187da4</link>
+      <guid isPermaLink="true">https://note.com/vivid_quince2775/n/nb0607b187da4</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+      <enclosure url="https://hyu001225-max.github.io/my-podcast/episodes/20261211-daily-2026-12-11.mp3" length="5430679" type="audio/mpeg" />
+      <description>AIの挙動がおかしいと報告するとき、再現のために会話の全文とログを丸ごと添えたことはないか。送ったあとで読み返すと、取引先の名前、社内のパス、コマンドの出力に混じった秘密の断片が入っていた。報告は一度送れば取り戻せない。相手の保管期間も、誰が読めるのかも、確かめないまま押した送信ボタンが、いちばん高くつく。
+
+原因は、会話と実行ログが平文の記録だということにある。AIが読んだファイル、打ったコマンド、返ってきた出力は、すべて一つの履歴に積まれる。履歴は要約されて小さくなるが、診断のために書き出す記録は小さくならない。不具合を再現するほど材料を厚くしたくなり、厚くするほど、本題と無関係な情報が混ざる。再現性を上げれば秘匿性が下がる。同...</description>
+      <itunes:summary>AIの挙動がおかしいと報告するとき、再現のために会話の全文とログを丸ごと添えたことはないか。送ったあとで読み返すと、取引先の名前、社内のパス、コマンドの出力に混じった秘密の断片が入っていた。報告は一度送れば取り戻せない。相手の保管期間も、誰が読めるのかも、確かめないまま押した送信ボタンが、いちばん高くつく。
+
+原因は、会話と実行ログが平文の記録だということにある。AIが読んだファイル、打ったコマンド、返ってきた出力は、すべて一つの履歴に積まれる。履歴は要約されて小さくなるが、診断のために書き出す記録は小さくならない。不具合を再現するほど材料を厚くしたくなり、厚くするほど、本題と無関係な情報が混ざる。再現性を上げれば秘匿性が下がる。同...</itunes:summary>
+      <itunes:author>とあるITエンジニア | AIと仕事の仕組み化</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <content:encoded>https://note.com/vivid_quince2775/n/nb0607b187da4</content:encoded>
+    </item>
+    <item>
       <title>AIエージェント日次速報 2026年12月10日版　仕事用と個人用のログインを同じ機械で使うとき、保存先と共有される範囲を先に分ける</title>
       <link>https://note.com/vivid_quince2775/n/n90b2ee327a39</link>
       <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n90b2ee327a39</guid>
@@ -3087,7 +3103,7 @@ Claude...</itunes:summary>
     <link>https://note.com/vivid_quince2775</link>
     <description>AIエージェントや業務OS化の動向を、実務目線でやわらかく整理して届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 10 Dec 2026 03:01:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:02:26 +0000</lastBuildDate>
     <itunes:author>とあるITエンジニア</itunes:author>
     <itunes:summary>AIエージェント、業務OS化、実務活用の観点から日次でニュースと示唆を届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
