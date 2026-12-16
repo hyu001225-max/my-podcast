@@ -2,6 +2,22 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>AIエージェント日次速報 2026年12月16日版　AIに長い仕事を自走させる前に、終わりの定義と止まる条件を渡し、完了を判定する者を決めておく</title>
+      <link>https://note.com/vivid_quince2775/n/n5788aa012817</link>
+      <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n5788aa012817</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+      <enclosure url="https://hyu001225-max.github.io/my-podcast/episodes/20261216-daily-2026-12-16.mp3" length="5137272" type="audio/mpeg" />
+      <description>「移行が終わるまで続けて」と頼んで席を立つ。戻ると、AIは最初の十分で「完了しました」と報告し、テストは走らせておらず、三つあるパッケージのうち一つしか触っていない。逆の失敗もある。終わりの定義がないまま走らせて、同じ修正を何十ターンも繰り返し、夜のあいだに利用枠を使い切る。どちらも、AIの能力ではなく、最初に渡した一文が原因である。
+
+長い仕事を自走させる機能は、各社が揃えて出してきた。ターンが終わるたびに別のモデルが「条件は満たされたか」を判定し、満たされていなければ次のターンを自動で始める。つまり、渡した条件の文章が、そのまま停止ボタンの仕様になる。条件が曖昧なら、判定役は曖昧に通すか、永遠に通さない。人間が毎ターン「続けて」...</description>
+      <itunes:summary>「移行が終わるまで続けて」と頼んで席を立つ。戻ると、AIは最初の十分で「完了しました」と報告し、テストは走らせておらず、三つあるパッケージのうち一つしか触っていない。逆の失敗もある。終わりの定義がないまま走らせて、同じ修正を何十ターンも繰り返し、夜のあいだに利用枠を使い切る。どちらも、AIの能力ではなく、最初に渡した一文が原因である。
+
+長い仕事を自走させる機能は、各社が揃えて出してきた。ターンが終わるたびに別のモデルが「条件は満たされたか」を判定し、満たされていなければ次のターンを自動で始める。つまり、渡した条件の文章が、そのまま停止ボタンの仕様になる。条件が曖昧なら、判定役は曖昧に通すか、永遠に通さない。人間が毎ターン「続けて」...</itunes:summary>
+      <itunes:author>とあるITエンジニア | AIと仕事の仕組み化</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <content:encoded>https://note.com/vivid_quince2775/n/n5788aa012817</content:encoded>
+    </item>
+    <item>
       <title>AIエージェント日次速報 2026年12月15日版　他人が書いたフォルダをAIで開く前に、信頼する前に読まれるものと、動くものと、無視されるものを分けて確かめる</title>
       <link>https://note.com/vivid_quince2775/n/ncef6469839a2</link>
       <guid isPermaLink="true">https://note.com/vivid_quince2775/n/ncef6469839a2</guid>
@@ -3171,7 +3187,7 @@ Claude...</itunes:summary>
     <link>https://note.com/vivid_quince2775</link>
     <description>AIエージェントや業務OS化の動向を、実務目線でやわらかく整理して届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 15 Dec 2026 03:01:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:01:50 +0000</lastBuildDate>
     <itunes:author>とあるITエンジニア</itunes:author>
     <itunes:summary>AIエージェント、業務OS化、実務活用の観点から日次でニュースと示唆を届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
