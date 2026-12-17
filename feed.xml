@@ -2,6 +2,22 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>AIエージェント日次速報 2026年12月17日版　AIの変更をGitの履歴に確定させる前に、誰の名義で、どの枝へ、どこまで自動で入るかを決める</title>
+      <link>https://note.com/vivid_quince2775/n/n9326b2578ab5</link>
+      <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n9326b2578ab5</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+      <enclosure url="https://hyu001225-max.github.io/my-podcast/episodes/20261217-daily-2026-12-17.mp3" length="4090284" type="audio/mpeg" />
+      <description>三か月前のコミットを開くと、書いたのは自分の名前になっている。ところが中身は覚えがない。AIが書いた変更を、確認しないまま「とりあえずコミット」して、そのまま流した記憶だけが残る。履歴は後から直しにくい。誰が書いたのか、どの枝に入ったのか、いつ公開側へ渡ったのかが曖昧なまま積み上がると、不具合の原因を追うときに、AIの出力と人間の判断を切り分けられなくなる。
+
+原因はAIの賢さにはない。確定の瞬間に、自分が何も決めていなかったことにある。ファイルの編集は取り消せても、公開側へ押し出した履歴は取り消しにくい。しかも各ツールは、コミットやpushを肩代わりする機能を持ち始めている。確定の作業が自動になるほど、確定の前に決める項目が増える...</description>
+      <itunes:summary>三か月前のコミットを開くと、書いたのは自分の名前になっている。ところが中身は覚えがない。AIが書いた変更を、確認しないまま「とりあえずコミット」して、そのまま流した記憶だけが残る。履歴は後から直しにくい。誰が書いたのか、どの枝に入ったのか、いつ公開側へ渡ったのかが曖昧なまま積み上がると、不具合の原因を追うときに、AIの出力と人間の判断を切り分けられなくなる。
+
+原因はAIの賢さにはない。確定の瞬間に、自分が何も決めていなかったことにある。ファイルの編集は取り消せても、公開側へ押し出した履歴は取り消しにくい。しかも各ツールは、コミットやpushを肩代わりする機能を持ち始めている。確定の作業が自動になるほど、確定の前に決める項目が増える...</itunes:summary>
+      <itunes:author>とあるITエンジニア | AIと仕事の仕組み化</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <content:encoded>https://note.com/vivid_quince2775/n/n9326b2578ab5</content:encoded>
+    </item>
+    <item>
       <title>AIエージェント日次速報 2026年12月16日版　AIに長い仕事を自走させる前に、終わりの定義と止まる条件を渡し、完了を判定する者を決めておく</title>
       <link>https://note.com/vivid_quince2775/n/n5788aa012817</link>
       <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n5788aa012817</guid>
@@ -3187,7 +3203,7 @@ Claude...</itunes:summary>
     <link>https://note.com/vivid_quince2775</link>
     <description>AIエージェントや業務OS化の動向を、実務目線でやわらかく整理して届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 16 Dec 2026 03:01:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:02:03 +0000</lastBuildDate>
     <itunes:author>とあるITエンジニア</itunes:author>
     <itunes:summary>AIエージェント、業務OS化、実務活用の観点から日次でニュースと示唆を届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
