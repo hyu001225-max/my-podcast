@@ -2,6 +2,22 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>AIエージェント日次速報 2026年12月19日版　「常に許可」を一度押したあと、その許可が残る場所と効く範囲と取り消し方を確かめる</title>
+      <link>https://note.com/vivid_quince2775/n/n11d66f961cea</link>
+      <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n11d66f961cea</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+      <enclosure url="https://hyu001225-max.github.io/my-podcast/episodes/20261219-daily-2026-12-19.mp3" length="5668916" type="audio/mpeg" />
+      <description>確認の画面が三十回も続くと、人は読まずに「常に許可」を押す。押した瞬間は楽になる。だが、そのとき何を許したのかは、画面を閉じた時点で記憶から消える。数週間後、まったく別の作業で同じコマンドが確認なしに走り、初めて「いつ許したのか」と気付く。許可は一度の操作で足されるのに、棚卸しの入口はどこにも自動では現れない。
+
+許可は会話の中にしか存在しない約束ではない。ほとんどのツールでは、設定ファイルや承認の状態として、次の起動にも残る。しかも保存先は、手元のユーザー、リポジトリ、全エージェント、組織のどこかに分かれる。範囲を知らずに押した一回の承認が、別のプロジェクトや夜間の自動実行にまで効く場合がある。確認を減らす工夫が、確認を通らない道...</description>
+      <itunes:summary>確認の画面が三十回も続くと、人は読まずに「常に許可」を押す。押した瞬間は楽になる。だが、そのとき何を許したのかは、画面を閉じた時点で記憶から消える。数週間後、まったく別の作業で同じコマンドが確認なしに走り、初めて「いつ許したのか」と気付く。許可は一度の操作で足されるのに、棚卸しの入口はどこにも自動では現れない。
+
+許可は会話の中にしか存在しない約束ではない。ほとんどのツールでは、設定ファイルや承認の状態として、次の起動にも残る。しかも保存先は、手元のユーザー、リポジトリ、全エージェント、組織のどこかに分かれる。範囲を知らずに押した一回の承認が、別のプロジェクトや夜間の自動実行にまで効く場合がある。確認を減らす工夫が、確認を通らない道...</itunes:summary>
+      <itunes:author>とあるITエンジニア | AIと仕事の仕組み化</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <content:encoded>https://note.com/vivid_quince2775/n/n11d66f961cea</content:encoded>
+    </item>
+    <item>
       <title>AIエージェント日次速報 2026年12月18日版　AIに考えさせる深さを選ぶ前に、既定値と上限と保存先を確かめる</title>
       <link>https://note.com/vivid_quince2775/n/nac9ca0516198</link>
       <guid isPermaLink="true">https://note.com/vivid_quince2775/n/nac9ca0516198</guid>
@@ -3219,7 +3235,7 @@ Claude...</itunes:summary>
     <link>https://note.com/vivid_quince2775</link>
     <description>AIエージェントや業務OS化の動向を、実務目線でやわらかく整理して届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 18 Dec 2026 03:01:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 03:01:56 +0000</lastBuildDate>
     <itunes:author>とあるITエンジニア</itunes:author>
     <itunes:summary>AIエージェント、業務OS化、実務活用の観点から日次でニュースと示唆を届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
