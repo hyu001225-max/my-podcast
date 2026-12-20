@@ -2,6 +2,26 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>AIエージェント日次速報 2026年12月20日版　長い会話が詰まる前に、文脈の残量と内訳をどこで見るかを確かめる</title>
+      <link>https://note.com/vivid_quince2775/n/nce41eaa9df37</link>
+      <guid isPermaLink="true">https://note.com/vivid_quince2775/n/nce41eaa9df37</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+      <enclosure url="https://hyu001225-max.github.io/my-podcast/episodes/20261220-daily-2026-12-20.mp3" length="5404766" type="audio/mpeg" />
+      <description>長い作業の後半で、AIの返答が急に雑になる。数時間前に決めた制約を忘れ、読んだはずのファイルをもう一度読み、同じ質問を繰り返す。こちらは指示を足して取り戻そうとするが、足した指示がさらに窓を埋める。原因は、モデルが一度に見られる範囲、つまり文脈の窓が、会話とファイルとコマンド出力で埋まったことにある。気分や相性の話ではない。
+
+厄介なのは、残量が見えないまま作業が進むことだ。窓の限界に近づけば、ツールは古い部分を要約に置き換える。そのとき、決めたはずの前提は要約の一行に縮むか、消える。気付くのは圧縮が走った後で、何が落ちたかを調べる手段もなくなっている。長い会話は、毎回の入力として全文が再処理されるため、費用も同時に膨らむ。
+
+直近...</description>
+      <itunes:summary>長い作業の後半で、AIの返答が急に雑になる。数時間前に決めた制約を忘れ、読んだはずのファイルをもう一度読み、同じ質問を繰り返す。こちらは指示を足して取り戻そうとするが、足した指示がさらに窓を埋める。原因は、モデルが一度に見られる範囲、つまり文脈の窓が、会話とファイルとコマンド出力で埋まったことにある。気分や相性の話ではない。
+
+厄介なのは、残量が見えないまま作業が進むことだ。窓の限界に近づけば、ツールは古い部分を要約に置き換える。そのとき、決めたはずの前提は要約の一行に縮むか、消える。気付くのは圧縮が走った後で、何が落ちたかを調べる手段もなくなっている。長い会話は、毎回の入力として全文が再処理されるため、費用も同時に膨らむ。
+
+直近...</itunes:summary>
+      <itunes:author>とあるITエンジニア | AIと仕事の仕組み化</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <content:encoded>https://note.com/vivid_quince2775/n/nce41eaa9df37</content:encoded>
+    </item>
+    <item>
       <title>AIエージェント日次速報 2026年12月19日版　「常に許可」を一度押したあと、その許可が残る場所と効く範囲と取り消し方を確かめる</title>
       <link>https://note.com/vivid_quince2775/n/n11d66f961cea</link>
       <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n11d66f961cea</guid>
@@ -3235,7 +3255,7 @@ Claude...</itunes:summary>
     <link>https://note.com/vivid_quince2775</link>
     <description>AIエージェントや業務OS化の動向を、実務目線でやわらかく整理して届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:01:56 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:02:00 +0000</lastBuildDate>
     <itunes:author>とあるITエンジニア</itunes:author>
     <itunes:summary>AIエージェント、業務OS化、実務活用の観点から日次でニュースと示唆を届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
