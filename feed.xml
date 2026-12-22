@@ -2,6 +2,22 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>AIエージェント日次速報 2026年12月22日版　AIが作業の途中で聞き返してきたとき、答える人がいなければ待つのか、勝手に進むのかを確かめる</title>
+      <link>https://note.com/vivid_quince2775/n/nc90c5b9a525d</link>
+      <guid isPermaLink="true">https://note.com/vivid_quince2775/n/nc90c5b9a525d</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+      <enclosure url="https://hyu001225-max.github.io/my-podcast/episodes/20261222-daily-2026-12-22.mp3" length="4444296" type="audio/mpeg" />
+      <description>夜のうちに任せた作業が、朝になっても一行も進んでいない。画面を開くと、AIが「どちらの方式で進めますか」と一問だけ投げて、そこで止まっている。逆の事故もある。席を外した数分のあいだに、質問が自動で閉じられ、AIが自分の判断で本番の設定を書き換えていた。どちらの場合も、AIの性能ではなく、質問に答える人がいなかったときの既定の動きを確かめていなかったことが原因である。
+
+質問は安全弁になる。曖昧な指示を想像で埋めて暴走するより、聞いて止まるほうが被害は小さい。ただし止まった作業は、待つ側の時間を食い続ける。しかも、質問が答えのないまま閉じたあとにAIが何を前提に進むかは、依頼文にもコードにも書かれていない。聞かれたのに答えなかった、と...</description>
+      <itunes:summary>夜のうちに任せた作業が、朝になっても一行も進んでいない。画面を開くと、AIが「どちらの方式で進めますか」と一問だけ投げて、そこで止まっている。逆の事故もある。席を外した数分のあいだに、質問が自動で閉じられ、AIが自分の判断で本番の設定を書き換えていた。どちらの場合も、AIの性能ではなく、質問に答える人がいなかったときの既定の動きを確かめていなかったことが原因である。
+
+質問は安全弁になる。曖昧な指示を想像で埋めて暴走するより、聞いて止まるほうが被害は小さい。ただし止まった作業は、待つ側の時間を食い続ける。しかも、質問が答えのないまま閉じたあとにAIが何を前提に進むかは、依頼文にもコードにも書かれていない。聞かれたのに答えなかった、と...</itunes:summary>
+      <itunes:author>とあるITエンジニア | AIと仕事の仕組み化</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <content:encoded>https://note.com/vivid_quince2775/n/nc90c5b9a525d</content:encoded>
+    </item>
+    <item>
       <title>AIエージェント日次速報 2026年12月21日版　AIに予約した作業の「朝9時」が、どの時刻帯の何時を指すかを、仕込む前に確かめる</title>
       <link>https://note.com/vivid_quince2775/n/n947dffd710e2</link>
       <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n947dffd710e2</guid>
@@ -3271,7 +3287,7 @@ Claude...</itunes:summary>
     <link>https://note.com/vivid_quince2775</link>
     <description>AIエージェントや業務OS化の動向を、実務目線でやわらかく整理して届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 21 Dec 2026 03:02:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:12:16 +0000</lastBuildDate>
     <itunes:author>とあるITエンジニア</itunes:author>
     <itunes:summary>AIエージェント、業務OS化、実務活用の観点から日次でニュースと示唆を届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
