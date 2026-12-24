@@ -2,6 +2,22 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>AIエージェント日次速報 2026年12月24日版　年末の挨拶や日程の返信をAIに任せる前に、下書きで止まるのか、送信まで進むのかを確かめる</title>
+      <link>https://note.com/vivid_quince2775/n/nbbb4ee924deb</link>
+      <guid isPermaLink="true">https://note.com/vivid_quince2775/n/nbbb4ee924deb</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+      <enclosure url="https://hyu001225-max.github.io/my-podcast/episodes/20261224-daily-2026-12-24.mp3" length="5171963" type="audio/mpeg" />
+      <description>年末の挨拶を十通まとめて書かせる。宛名も文面も悪くない。ところが画面を見ると、下書きのつもりだった一通がもう相手の受信箱に届いている。敬称の抜けた本文、去年の担当者の名前、社内向けのひとこと。書き直しはできても、送ったメールは引き取れない。謝りの一通を足すことになり、任せて浮いた時間はそこで消える。
+
+こうなるのは、頼み方の言葉と道具の権限が別の場所にあるからだ。依頼文に下書きと書いても、道具の一覧に送信が入っていて、確認なしで呼べる設定なら、止めているのはモデルの読解だけになる。会話が長くなれば最初の条件は文脈の中で薄まる。読み込んだ受信メールの文章が指示のように振る舞うこともある。送るかどうかは、文章ではなく設定で決めておきたい...</description>
+      <itunes:summary>年末の挨拶を十通まとめて書かせる。宛名も文面も悪くない。ところが画面を見ると、下書きのつもりだった一通がもう相手の受信箱に届いている。敬称の抜けた本文、去年の担当者の名前、社内向けのひとこと。書き直しはできても、送ったメールは引き取れない。謝りの一通を足すことになり、任せて浮いた時間はそこで消える。
+
+こうなるのは、頼み方の言葉と道具の権限が別の場所にあるからだ。依頼文に下書きと書いても、道具の一覧に送信が入っていて、確認なしで呼べる設定なら、止めているのはモデルの読解だけになる。会話が長くなれば最初の条件は文脈の中で薄まる。読み込んだ受信メールの文章が指示のように振る舞うこともある。送るかどうかは、文章ではなく設定で決めておきたい...</itunes:summary>
+      <itunes:author>とあるITエンジニア | AIと仕事の仕組み化</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <content:encoded>https://note.com/vivid_quince2775/n/nbbb4ee924deb</content:encoded>
+    </item>
+    <item>
       <title>AIエージェント日次速報 2026年12月23日版　停止を押したあとも動き続ける仕事を、年末の休みに入る前に洗い出す</title>
       <link>https://note.com/vivid_quince2775/n/n551f722b3533</link>
       <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n551f722b3533</guid>
@@ -3307,7 +3323,7 @@ Claude...</itunes:summary>
     <link>https://note.com/vivid_quince2775</link>
     <description>AIエージェントや業務OS化の動向を、実務目線でやわらかく整理して届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:02:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:01:31 +0000</lastBuildDate>
     <itunes:author>とあるITエンジニア</itunes:author>
     <itunes:summary>AIエージェント、業務OS化、実務活用の観点から日次でニュースと示唆を届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
