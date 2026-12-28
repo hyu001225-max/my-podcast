@@ -2,6 +2,26 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>AIエージェント日次速報 2026年12月28日版　仕事納めにAIの作業場所を片付ける前に、一緒に消えるファイルと戻せる期限を確かめる</title>
+      <link>https://note.com/vivid_quince2775/n/n5b5fa806da52</link>
+      <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n5b5fa806da52</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
+      <enclosure url="https://hyu001225-max.github.io/my-podcast/episodes/20261228-daily-2026-12-28.mp3" length="5401422" type="audio/mpeg" />
+      <description>仕事納めに作業用のフォルダを消す。変更なしと表示されたので、迷わず削除を選んだ。年明けに同じ仕事を再開すると、接続先を書いた.envがない。調整を重ねた検証用のデータも、途中で作った集計スクリプトもない。作り直しで午前が終わる。
+
+AIが暴走したわけではない。Gitが追跡しないファイルは、道具の片付け機能から作業として数えられないことがある。逆に、残ったと思っていた控えに期限がある場合もある。クラウドの作業機は、使わないまま日数が過ぎると中身が入れ替わる。画面に会話が残っていても、その会話が使っていたディスクまで残るとは限らない。
+
+直近の数回は、停止後に残る仕事、外への送信、会話の写し、貸した接続、読み込まれる指示を見てきた。今日...</description>
+      <itunes:summary>仕事納めに作業用のフォルダを消す。変更なしと表示されたので、迷わず削除を選んだ。年明けに同じ仕事を再開すると、接続先を書いた.envがない。調整を重ねた検証用のデータも、途中で作った集計スクリプトもない。作り直しで午前が終わる。
+
+AIが暴走したわけではない。Gitが追跡しないファイルは、道具の片付け機能から作業として数えられないことがある。逆に、残ったと思っていた控えに期限がある場合もある。クラウドの作業機は、使わないまま日数が過ぎると中身が入れ替わる。画面に会話が残っていても、その会話が使っていたディスクまで残るとは限らない。
+
+直近の数回は、停止後に残る仕事、外への送信、会話の写し、貸した接続、読み込まれる指示を見てきた。今日...</itunes:summary>
+      <itunes:author>とあるITエンジニア | AIと仕事の仕組み化</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <content:encoded>https://note.com/vivid_quince2775/n/n5b5fa806da52</content:encoded>
+    </item>
+    <item>
       <title>AIエージェント日次速報 2026年12月27日版　年末に指示ファイルを直す前に、今の会話にどのルールが読み込まれているかを一覧で確かめる</title>
       <link>https://note.com/vivid_quince2775/n/n06b692019aae</link>
       <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n06b692019aae</guid>
@@ -3375,7 +3395,7 @@ Claude...</itunes:summary>
     <link>https://note.com/vivid_quince2775</link>
     <description>AIエージェントや業務OS化の動向を、実務目線でやわらかく整理して届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:01:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:01:48 +0000</lastBuildDate>
     <itunes:author>とあるITエンジニア</itunes:author>
     <itunes:summary>AIエージェント、業務OS化、実務活用の観点から日次でニュースと示唆を届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
