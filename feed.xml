@@ -2,6 +2,26 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>AIエージェント日次速報 2026年12月29日版　帰省先のスマホから自宅のAIを動かす前に、誰がその入口から指示できるかと、端末をなくしたときの切り方を確かめる</title>
+      <link>https://note.com/vivid_quince2775/n/n519cc5fa109d</link>
+      <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n519cc5fa109d</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0900</pubDate>
+      <enclosure url="https://hyu001225-max.github.io/my-podcast/episodes/20261229-daily-2026-12-29.mp3" length="4771140" type="audio/mpeg" />
+      <description>帰省の新幹線で、自宅のPCに走らせた仕事の続きが気になる。スマホを開くと接続先がオフラインになっている。PCは出発してまもなく眠っていた。三日後に帰るまで何も進まず、急ぎの確認は手作業に戻る。
+
+もっと困るのは反対の場合だ。入口は開いたままで、以前に承認した古いスマホや、試しに通したチャットの相手が残っている。遠隔の窓口から指示する人は、家のファイルを読ませ、コマンドを走らせることまでできる。会話を覗くだけでは済まない。端末をなくしてから切り方を探すと、年末の人混みの中で英語の設定画面を読むことになる。
+
+直近の数回は、読み込まれる指示、貸した接続、片付けで消える作業場所を見てきた。今日は外から自分の道具へ入る側を扱う。7つの公式資...</description>
+      <itunes:summary>帰省の新幹線で、自宅のPCに走らせた仕事の続きが気になる。スマホを開くと接続先がオフラインになっている。PCは出発してまもなく眠っていた。三日後に帰るまで何も進まず、急ぎの確認は手作業に戻る。
+
+もっと困るのは反対の場合だ。入口は開いたままで、以前に承認した古いスマホや、試しに通したチャットの相手が残っている。遠隔の窓口から指示する人は、家のファイルを読ませ、コマンドを走らせることまでできる。会話を覗くだけでは済まない。端末をなくしてから切り方を探すと、年末の人混みの中で英語の設定画面を読むことになる。
+
+直近の数回は、読み込まれる指示、貸した接続、片付けで消える作業場所を見てきた。今日は外から自分の道具へ入る側を扱う。7つの公式資...</itunes:summary>
+      <itunes:author>とあるITエンジニア | AIと仕事の仕組み化</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <content:encoded>https://note.com/vivid_quince2775/n/n519cc5fa109d</content:encoded>
+    </item>
+    <item>
       <title>AIエージェント日次速報 2026年12月28日版　仕事納めにAIの作業場所を片付ける前に、一緒に消えるファイルと戻せる期限を確かめる</title>
       <link>https://note.com/vivid_quince2775/n/n5b5fa806da52</link>
       <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n5b5fa806da52</guid>
@@ -3395,7 +3415,7 @@ Claude...</itunes:summary>
     <link>https://note.com/vivid_quince2775</link>
     <description>AIエージェントや業務OS化の動向を、実務目線でやわらかく整理して届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 28 Dec 2026 03:01:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:01:42 +0000</lastBuildDate>
     <itunes:author>とあるITエンジニア</itunes:author>
     <itunes:summary>AIエージェント、業務OS化、実務活用の観点から日次でニュースと示唆を届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
