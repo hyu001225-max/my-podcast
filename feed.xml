@@ -2,6 +2,26 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>AIエージェント日次速報 2026年12月30日版　今年のAIの使い方を振り返る前に、その数字がどの端末と期間を数えているかを確かめる</title>
+      <link>https://note.com/vivid_quince2775/n/n73d48a43ef2f</link>
+      <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n73d48a43ef2f</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+      <enclosure url="https://hyu001225-max.github.io/my-podcast/episodes/20261230-daily-2026-12-30.mp3" length="6067649" type="audio/mpeg" />
+      <description>年末に「今年はAIをどれだけ使ったか」を見ようとして、利用画面を開く。出てきた数字が思ったより小さい。仕事用のノートで打った分が入っていないのか、古い会話が消えたのか、そもそも直近1週間しか数えていないのか、画面の数字だけでは分からない。
+
+その数字を根拠に来年の契約を下げると、年明けに枠が尽きて作業が止まる。逆に、残量の割合を消費量と読み違えて上の契約へ移れば、払いすぎになる。端末の中の会話記録から作る集計と、アカウント側の請求の記録は、同じ「利用状況」という名前で並んでいても数えている対象が違う。
+
+直近の数回は、読み込まれる指示、片付けで消える作業場所、外から指示できる入口を見てきた。今日は年の瀬なので、使った記録を扱う。7つ...</description>
+      <itunes:summary>年末に「今年はAIをどれだけ使ったか」を見ようとして、利用画面を開く。出てきた数字が思ったより小さい。仕事用のノートで打った分が入っていないのか、古い会話が消えたのか、そもそも直近1週間しか数えていないのか、画面の数字だけでは分からない。
+
+その数字を根拠に来年の契約を下げると、年明けに枠が尽きて作業が止まる。逆に、残量の割合を消費量と読み違えて上の契約へ移れば、払いすぎになる。端末の中の会話記録から作る集計と、アカウント側の請求の記録は、同じ「利用状況」という名前で並んでいても数えている対象が違う。
+
+直近の数回は、読み込まれる指示、片付けで消える作業場所、外から指示できる入口を見てきた。今日は年の瀬なので、使った記録を扱う。7つ...</itunes:summary>
+      <itunes:author>とあるITエンジニア | AIと仕事の仕組み化</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <content:encoded>https://note.com/vivid_quince2775/n/n73d48a43ef2f</content:encoded>
+    </item>
+    <item>
       <title>AIエージェント日次速報 2026年12月29日版　帰省先のスマホから自宅のAIを動かす前に、誰がその入口から指示できるかと、端末をなくしたときの切り方を確かめる</title>
       <link>https://note.com/vivid_quince2775/n/n519cc5fa109d</link>
       <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n519cc5fa109d</guid>
@@ -3415,7 +3435,7 @@ Claude...</itunes:summary>
     <link>https://note.com/vivid_quince2775</link>
     <description>AIエージェントや業務OS化の動向を、実務目線でやわらかく整理して届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:01:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:01:25 +0000</lastBuildDate>
     <itunes:author>とあるITエンジニア</itunes:author>
     <itunes:summary>AIエージェント、業務OS化、実務活用の観点から日次でニュースと示唆を届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
