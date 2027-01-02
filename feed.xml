@@ -2,6 +2,26 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>AIエージェント日次速報 2027年1月2日版　年明けの調べ物を頼む前に、AIの「今日」がいつで、読んだ情報がいつのものかを確かめる</title>
+      <link>https://note.com/vivid_quince2775/n/n7f4d135ac407</link>
+      <guid isPermaLink="true">https://note.com/vivid_quince2775/n/n7f4d135ac407</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0900</pubDate>
+      <enclosure url="https://hyu001225-max.github.io/my-podcast/episodes/20270102-daily-2027-01-02.mp3" length="5340400" type="audio/mpeg" />
+      <description>年が明けて最初の依頼で、AIに「今年の予定表を作って」と頼む。返ってきた表の曜日が一年分ずれていて、気づくのは会議の案内を送った後だ。料金や締切を調べさせれば、去年の秋の数字が今の数字のような顔で並ぶ。直すのは数分でも、送った相手への訂正は数分で済まない。
+
+原因は一つではない。モデルが学んだ知識、道具が会話に渡す日付、検索が返すページの新しさは、それぞれ別の時点を指すことがある。年をまたいで開きっぱなしにした会話には、去年の前提がそのまま積まれている。依頼文に「今年」「来月」とだけ書けば、どの時点を基準に読むかをAIに任せることになる。
+
+直近の数回は、利用の記録、引っ越し、定期実行の寿命を見てきた。1月2日の今日は、仕事始めの前...</description>
+      <itunes:summary>年が明けて最初の依頼で、AIに「今年の予定表を作って」と頼む。返ってきた表の曜日が一年分ずれていて、気づくのは会議の案内を送った後だ。料金や締切を調べさせれば、去年の秋の数字が今の数字のような顔で並ぶ。直すのは数分でも、送った相手への訂正は数分で済まない。
+
+原因は一つではない。モデルが学んだ知識、道具が会話に渡す日付、検索が返すページの新しさは、それぞれ別の時点を指すことがある。年をまたいで開きっぱなしにした会話には、去年の前提がそのまま積まれている。依頼文に「今年」「来月」とだけ書けば、どの時点を基準に読むかをAIに任せることになる。
+
+直近の数回は、利用の記録、引っ越し、定期実行の寿命を見てきた。1月2日の今日は、仕事始めの前...</itunes:summary>
+      <itunes:author>とあるITエンジニア | AIと仕事の仕組み化</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <content:encoded>https://note.com/vivid_quince2775/n/n7f4d135ac407</content:encoded>
+    </item>
+    <item>
       <title>AIエージェント日次速報 2027年1月1日版　元日に、去年仕込んだAIの定期実行がいつ終わるのかを、回数と期限と失敗の条件で確かめる</title>
       <link>https://note.com/vivid_quince2775/n/nd34123101de4</link>
       <guid isPermaLink="true">https://note.com/vivid_quince2775/n/nd34123101de4</guid>
@@ -3475,7 +3495,7 @@ Claude...</itunes:summary>
     <link>https://note.com/vivid_quince2775</link>
     <description>AIエージェントや業務OS化の動向を、実務目線でやわらかく整理して届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:01:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:06:14 +0000</lastBuildDate>
     <itunes:author>とあるITエンジニア</itunes:author>
     <itunes:summary>AIエージェント、業務OS化、実務活用の観点から日次でニュースと示唆を届けるポッドキャストです。 https://listen.style/p/toaruitengineer?98F2FAeB</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
